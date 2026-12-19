@@ -6,7 +6,7 @@ install:
    - id -a
    - ls -al
    - rm -Rfv ~/.m2/
-   - unzip local_maven_trifa_jni_1.0.220.zip
+   - unzip local_maven_trifa_jni_1.0.221.zip
    - mv -v root/.m2 ~/
 
 
